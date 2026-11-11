@@ -1,3 +1,14 @@
+> **CultureReset fork of [wxt-dev/wxt](https://github.com/wxt-dev/wxt).** ⚡ Next-gen Web Extension Framework.
+>
+> - **Why it is here:** Saved for reference.
+> - **Does anything run from it:** No.
+> - **Changes:** The default branch has no CultureReset commits; it is upstream as of the last sync.
+> - **License:** MIT, from upstream. For updates and issues, use [upstream](https://github.com/wxt-dev/wxt).
+>
+> The upstream README follows unchanged.
+
+---
+
 <div align="center">
 
 # <img align="top" width="44" src="https://raw.githubusercontent.com/wxt-dev/wxt/HEAD/docs/public/hero-logo.svg" alt="WXT Logo"> WXT
